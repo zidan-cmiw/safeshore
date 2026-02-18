@@ -1,0 +1,39 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Sensitive files
+config.js
+koneksi.php
+
+# Database
+*.sql
+*.db
+
+# Large binary files - Exclude large video files and images
+uploads/videos/*.mp4
+uploads/videos/*.avi
+uploads/videos/*.mov
+uploads/videos/*.webm
+uploads/edukasi/*
+uploads/cara_penggunaan/*
+uploads/thumbnails/*
+!uploads/edukasi/.gitkeep
+!uploads/cara_penggunaan/.gitkeep
+!uploads/thumbnails/.gitkeep
+
+# Dependencies (if any)
+vendor/
+node_modules/
